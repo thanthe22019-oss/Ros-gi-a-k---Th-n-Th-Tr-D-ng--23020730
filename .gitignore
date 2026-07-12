@@ -1,0 +1,7 @@
+build/
+install/
+log/
+*.7z
+__pycache__/
+*.pyc
+*.egg-info/
